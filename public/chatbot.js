@@ -23,7 +23,7 @@
         color: "#fff",
         display: "flex",
         alignItems: "center",
-        justifycontent: "center",
+        justifyContent: "center",
         cursor: "pointer",
         fontSize: "22px",
         boxShadow: "0 15px 40px rgba(0,0,0,0.35)",
@@ -43,7 +43,7 @@
         background: "#fff",
         display: "none",
         flexDirection: "column",
-        ovrflow: "hidden",
+        overflow: "hidden",
         fontFamily: "Inter, system-ui, sans-serif",
         boxShadow: "0 25px 60px rgba(0,0,0,0.25)",
         zIndex: "99999",
@@ -65,7 +65,7 @@
     flex:1;
     padding: 12px;
     overflow-y:auto;
-    backgrond : #f9fafb;
+    background : #f9fafb;
     display:flex;
     flex-direction:column;">
     </div>
@@ -75,12 +75,12 @@
     border-top:1px solid #e5e7eb;
     padding:8px;
     gap: 6px;">
-    <input id="chat-input" type"text" style="
+    <input id="chat-input" type="text" style="
     flex:1;
     padding:8px 10px;
     border: 1px solid #d1d5db;
     border-radius: 8px;
-    fonst-size:13px;
+    font-size:13px;
     outline:none;
     " placeholder = "Type a message"/>
     <button id="chat-send" style="
