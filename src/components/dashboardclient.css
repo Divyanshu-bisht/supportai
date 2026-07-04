@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500&display=swap');
+
+.dashboard {
+    min-height: 100vh;
+    background: #f4f5f7;
+    font-family: DM Sans, sans-serif;
+}
+
+/* ---------- Nav ---------- */
+.Nav {
+    height: 3.5rem;
+}
+
+.dashnav {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.2rem 10%;
+    background-color: #fbfeff;
+    border-bottom: 1px solid rgb(230, 230, 230);
+}
+
+.dashnav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #454650;
+    letter-spacing: .02em;
+    cursor: pointer;
+}
+
+.dashnav-logo span {
+    color: #acacac;
+    font-style: italic;
+}
+
+.dashnav-embed-btn {
+    font-size: 13.5px;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+    color: #454650;
+    background: #ffffff;
+    border: 1px solid #dcdde2;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.dashnav-embed-btn:hover {
+    background: #f7f7f8;
+    border-color: #c9cad0;
+}
+
+/* ---------- Main ---------- */
+.dashmain {
+    height: 93vh;
+    display: flex;
+    justify-content: center;
+    padding: 48px 24px;
+}
+
+.dashcard {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 100%;
+    max-width: 700px;
+    background: #ffffff;
+    border: 1px solid #ebebee;
+    border-radius: 14px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    padding: 40px 44px 36px;
+}
+
+.dashcard-header h1 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #16171c;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+}
+
+.dashcard-header p {
+    font-size: 14px;
+    color: #8b8d97;
+    margin: 0 0 32px;
+}
+
+/* ---------- Section ---------- */
+
+.dashsection-cont {
+    gap: 2.5rem;
+    margin-top: -1rem;
+}
+
+.dashsection {
+    margin-bottom: 30px;
+}
+
+.dashsection h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1f;
+    margin: 0 0 4px;
+}
+
+.dashsection-subtext {
+    font-size: 13px;
+    color: #9294a0;
+    margin: 0 0 14px;
+}
+
+.dashsection>h2+.dashsection-fields {
+    margin-top: 14px;
+}
+
+.dashsection-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ---------- Inputs ---------- */
+.dashinput {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 13.5px;
+    color: #1a1a1f;
+    background: #ffffff;
+    border: 1px solid #e2e3e8;
+    border-radius: 9px;
+    padding: 12px 14px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dashinput::placeholder {
+    color: #a9abb4;
+}
+
+.dashinput:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ---------- Textarea ---------- */
+.dashtextarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 220px;
+    resize: vertical;
+    font-size: 13.5px;
+    font-family: inherit;
+    line-height: 1.7;
+    color: #1a1a1f;
+    background: #ffffff;
+    border: 1px solid #e2e3e8;
+    border-radius: 9px;
+    padding: 14px 16px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dashtextarea::placeholder {
+    color: #a9abb4;
+    white-space: pre-line;
+}
+
+.dashtextarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ---------- Buttons / footer ---------- */
+.dashbtns {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.dashsave-btn {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #17181c;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 22px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.dashsave-btn:hover:not(:disabled) {
+    background: #000000;
+}
+
+.dashsave-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.dashsaved-msg {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #16a34a;
+}
