@@ -207,3 +207,133 @@
     font-weight: 500;
     color: #16a34a;
 }
+
+/* ---------- Responsive ---------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .dashnav {
+        padding: 0.2rem 6%;
+    }
+
+    .dashnav-logo {
+        font-size: 1.15rem;
+    }
+
+    .dashnav-embed-btn {
+        font-size: 13px;
+        padding: 7px 14px;
+    }
+
+    .dashmain {
+        height: auto;
+        min-height: 93vh;
+        padding: 32px 16px;
+    }
+
+    .dashcard {
+        max-width: 100%;
+        padding: 32px 28px 28px;
+    }
+
+    .dashcard-header h1 {
+        font-size: 21px;
+    }
+
+    .dashsection-cont {
+        gap: 2rem;
+    }
+
+    .dashtextarea {
+        min-height: 180px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .Nav {
+        height: auto;
+        min-height: 3.5rem;
+    }
+
+    .dashnav {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0.6rem 5%;
+    }
+
+    .dashnav-logo {
+        font-size: 1.05rem;
+    }
+
+    .dashnav-embed-btn {
+        font-size: 12.5px;
+        padding: 6px 12px;
+    }
+
+    .dashmain {
+        padding: 20px 12px;
+    }
+
+    .dashcard {
+        border-radius: 10px;
+        padding: 24px 18px 20px;
+    }
+
+    .dashcard-header h1 {
+        font-size: 19px;
+    }
+
+    .dashcard-header p {
+        font-size: 13px;
+        margin-bottom: 24px;
+    }
+
+    .dashsection-cont {
+        gap: 1.5rem;
+    }
+
+    .dashsection h2 {
+        font-size: 14px;
+    }
+
+    .dashsection-subtext {
+        font-size: 12.5px;
+    }
+
+    .dashinput,
+    .dashtextarea {
+        font-size: 13px;
+        padding: 11px 12px;
+    }
+
+    .dashtextarea {
+        min-height: 150px;
+    }
+
+    .dashbtns {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dashsave-btn {
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+    }
+
+    .dashsaved-msg {
+        font-size: 13px;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+    .dashcard {
+        padding: 20px 14px 18px;
+    }
+
+    .dashcard-header h1 {
+        font-size: 17px;
+    }
+}

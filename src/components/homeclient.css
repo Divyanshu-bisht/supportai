@@ -348,3 +348,142 @@
     padding: 24px 0;
     font-weight: 500;
 }
+
+/* ---------- Tablet (≤1024px) ---------- */
+@media (max-width: 1024px) {
+    .nav {
+        padding: 0.2rem 5%;
+    }
+
+    .hero-cont {
+        padding: 0 2rem;
+        gap: 1.5rem;
+    }
+
+    .left h1 {
+        font-size: 2.2rem;
+    }
+
+    .cards {
+        gap: 16px;
+    }
+
+    .features-section {
+        padding: 60px 20px;
+        height: auto;
+    }
+}
+
+/* ---------- Small tablet / large mobile (≤768px) ---------- */
+@media (max-width: 768px) {
+    .Hero {
+        height: auto;
+        padding: 3rem 0;
+    }
+
+    .hero-cont {
+        grid-template-columns: 1fr;
+        padding: 0 1.5rem;
+        text-align: center;
+    }
+
+    .left {
+        align-items: center;
+    }
+
+    .left h1 {
+        font-size: 1.9rem;
+    }
+
+    .left p {
+        max-width: 100%;
+    }
+
+    .cta-group {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .right {
+        margin-top: 2rem;
+    }
+
+    .chat-card {
+        max-width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 16px;
+    }
+
+    .card {
+        height: auto;
+    }
+
+    .features-section {
+        height: auto;
+        padding: 50px 16px;
+    }
+
+    .features-heading {
+        font-size: 24px;
+        margin-bottom: 5vh;
+        margin-top: 3vh;
+    }
+}
+
+/* ---------- Mobile (≤480px) ---------- */
+@media (max-width: 480px) {
+    .nav {
+        padding: 0.2rem 4%;
+    }
+
+    .homelogo {
+        font-size: 1.1rem;
+    }
+
+    .homelogin {
+        font-size: .75rem;
+        padding: 0.1rem 1.1rem;
+    }
+
+    .hero-cont {
+        padding: 0 1rem;
+    }
+
+    .left h1 {
+        font-size: 1.6rem;
+    }
+
+    .left p {
+        font-size: .9rem;
+    }
+
+    .cta-group {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.75rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+
+    .chat-card {
+        padding: 1rem;
+    }
+
+    .chat-fab {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: -1rem;
+        right: 0.75rem;
+    }
+
+    .avatar-dropdown {
+        min-width: 120px;
+    }
+}

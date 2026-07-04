@@ -279,3 +279,217 @@
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
   cursor: pointer;
 }
+
+/* ============ RESPONSIVE ============ */
+
+/* ---------- Tablet (≤768px) ---------- */
+@media (max-width: 768px) {
+  .embednav-inner {
+    padding: 16px 20px;
+  }
+
+  .logo {
+    font-size: 1.15rem;
+  }
+
+  .back-btn {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+
+  .embed.main {
+    padding: 20px 16px;
+    height: auto;
+  }
+
+  .embed-card {
+    padding: 28px 24px;
+    border-radius: 14px;
+  }
+
+  .embed-title {
+    font-size: 22px;
+  }
+
+  .embed-desc {
+    font-size: 13.5px;
+  }
+
+  .embedcode {
+    padding: 16px 18px;
+  }
+
+  .embedcode pre {
+    font-size: 12.5px;
+    padding-right: 50px;
+  }
+
+  .copy-btn {
+    top: 12px;
+    right: 14px;
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  .steps-list {
+    font-size: 13.5px;
+    padding-left: 18px;
+    margin-bottom: 24px;
+  }
+
+  .preview-title {
+    font-size: 17px;
+  }
+
+  .browser-content {
+    min-height: 220px;
+    padding: 16px;
+  }
+
+  .chat-widget {
+    width: 190px;
+    right: 16px;
+    bottom: 68px;
+  }
+
+  .chat-toggle {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+}
+
+/* ---------- Mobile (≤480px) ---------- */
+@media (max-width: 480px) {
+  .embednav-inner {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 1.05rem;
+  }
+
+  .back-btn {
+    font-size: 12.5px;
+    padding: 6px 12px;
+    border-radius: 6px;
+  }
+
+  .embed.main {
+    padding: 14px 10px;
+  }
+
+  .embed-card {
+    padding: 20px 16px;
+    border-radius: 12px;
+    box-shadow: none;
+  }
+
+  .embed-title {
+    font-size: 19px;
+  }
+
+  .embed-desc {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .embedcode {
+    padding: 14px 14px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+  }
+
+  .embedcode pre {
+    font-size: 11.5px;
+    line-height: 1.6;
+    padding-right: 0;
+    padding-bottom: 36px; /* room for copy button below text */
+  }
+
+  .copy-btn {
+    top: auto;
+    bottom: 12px;
+    right: 14px;
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .steps-list {
+    font-size: 13px;
+    line-height: 1.8;
+    padding-left: 16px;
+    margin-bottom: 20px;
+  }
+
+  .preview-title {
+    font-size: 16px;
+  }
+
+  .preview-desc {
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+
+  .browser-topbar {
+    padding: 8px 10px;
+  }
+
+  .browser-url {
+    font-size: 11px;
+    margin-left: -24px;
+  }
+
+  .browser-content {
+    min-height: 180px;
+    padding: 12px;
+  }
+
+  .chat-widget {
+    width: calc(100vw - 32px);
+    max-width: 260px;
+    right: 12px;
+    bottom: 64px;
+  }
+
+  .chat-header {
+    padding: 9px 12px;
+  }
+
+  .chat-body {
+    padding: 10px;
+    gap: 6px;
+  }
+
+  .msg {
+    font-size: 12px;
+    max-width: 90%;
+  }
+
+  .chat-toggle {
+    right: 12px;
+    bottom: 12px;
+    width: 42px;
+    height: 42px;
+    font-size: 15px;
+  }
+}
+
+/* ---------- Small mobile (≤360px) ---------- */
+@media (max-width: 360px) {
+  .embed-title {
+    font-size: 17px;
+  }
+
+  .embedcode pre {
+    font-size: 11px;
+  }
+
+  .chat-widget {
+    max-width: 220px;
+  }
+}
