@@ -18,7 +18,7 @@ function DashboardClient({ownerId}:{ownerId:string}) {
   const handlSettings=async()=>{
     setLoading(true)
     try {
-      const result =await axios.post("api/settings",{ownerId,businessName,supportEmail,knowledge})
+      const result =await axios.post("/api/settings",{ownerId,businessName,supportEmail,knowledge})
       setLoading(false)
       setSaved(true)
       setTimeout(() => {
@@ -40,7 +40,10 @@ function DashboardClient({ownerId}:{ownerId:string}) {
     } catch (error) {
       console.log(error)
     }
-    }}
+    
+    }
+  handleGetDetails()}
+  
   },[ownerId])
 
   return (
