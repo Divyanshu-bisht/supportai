@@ -1,6 +1,6 @@
 (function () {
 
-    const api = "http://localhost:3000/api/chat"
+    const api = "https://supportai-divyanshu-bisht.vercel.app/api/chat"
     const scriptTag = document.currentScript
     const ownerId = scriptTag.getAttribute("data-owner-id")
 
